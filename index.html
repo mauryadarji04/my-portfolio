@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#cfe0ee">
+  <meta name="description" content="Maurya Darji is a computer engineering student and software builder. Projects in AI, full-stack web and real-time systems, six hackathons, and an Oracle HCM internship at Accenture.">
+  <meta property="og:title" content="Maurya Darji — Still Becoming">
+  <meta property="og:description" content="Software builder, curious by nature. Projects, hackathons and internships, told from sunrise to night.">
+  <meta property="og:type" content="website">
+  <title>Maurya Darji — Still Becoming</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23101a30'/%3E%3Ccircle cx='32' cy='36' r='14' fill='%23ffb320'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="assets/portrait-data.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body data-sky="dawn">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="sky" aria-hidden="true">
+    <canvas id="stars"></canvas>
+    <div class="orb" id="orb"><i class="sun"></i><i class="moon"></i></div>
+  </div>
+
+  <header class="bar">
+    <a class="mark" href="#top" aria-label="Maurya Darji, back to top">Maurya Darji</a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#hackathons">Hackathons</a>
+      <a href="#projects">Projects</a>
+      <a href="#internship">Experience</a>
+      <a class="nav-cta" href="#contact">Contact</a>
+    </nav>
+    <p class="clock" aria-hidden="true"><span id="clock">6:00 am</span></p>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="top" data-sky="dawn">
+      <h1 class="name"><span>Maurya</span><span>Darji</span></h1>
+      <div class="portrait" id="portrait">
+        <img src="assets/maurya-portrait.jpg" alt="Portrait of Maurya Darji, smiling, wearing glasses and a dusty-pink hoodie" width="384" height="412">
+        <canvas id="portrait-canvas" aria-hidden="true"></canvas>
+      </div>
+      <div class="hero-copy">
+        <p class="hero-lead">Computer engineering student at Pandit Deendayal Energy University. I turn curious ideas into things people can use, and I keep building when the first answer is no.</p>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#projects">See my projects</a>
+          <a class="btn btn-quiet" href="#hackathons">Read the hackathon story</a>
+        </div>
+      </div>
+      <p class="hero-hint" id="hint">Move through the portrait. Click to scatter it. Scroll and the day goes by.</p>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about" data-sky="day">
+      <div class="wrap about-grid">
+        <h2 class="display">Curious about how things work.</h2>
+        <div class="prose">
+          <p class="lead">I learn by making: sketching an idea, testing what works, and improving it one decision at a time.</p>
+          <p>My projects run from real-time collaboration to inventory systems and personal finance tools. Hackathons taught me to handle rejection. Internships let me learn from new people and see how software gets made outside a classroom.</p>
+        </div>
+      </div>
+      <dl class="wrap facts">
+        <div><dt>CGPA</dt><dd><span data-count="9.18" data-decimals="2">9.18</span></dd></div>
+        <div><dt>Hackathons entered</dt><dd><span data-count="6">6</span></dd></div>
+        <div><dt>Projects built</dt><dd><span data-count="5">5</span></dd></div>
+        <div><dt>HCM workforce transactions</dt><dd><span data-count="7">7</span>+</dd></div>
+        <div><dt>Learning programs completed</dt><dd><span data-count="4">4</span></dd></div>
+      </dl>
+      <div class="tools" aria-label="Tools and technologies I work with">
+        <div class="tools-track">
+          <ul>
+            <li>Python</li><li>FastAPI</li><li>React</li><li>Next.js</li><li>TypeScript</li><li>Node.js</li><li>Express</li><li>Socket.io</li><li>MongoDB</li><li>PostgreSQL</li><li>SQL Server</li><li>Redis</li><li>Kotlin</li><li>Flutter</li><li>ASP.NET Core</li><li>Oracle Fusion HCM</li><li>CatBoost</li><li>LangChain</li><li>Docker</li><li>GitHub Actions</li>
+          </ul>
+          <ul aria-hidden="true">
+            <li>Python</li><li>FastAPI</li><li>React</li><li>Next.js</li><li>TypeScript</li><li>Node.js</li><li>Express</li><li>Socket.io</li><li>MongoDB</li><li>PostgreSQL</li><li>SQL Server</li><li>Redis</li><li>Kotlin</li><li>Flutter</li><li>ASP.NET Core</li><li>Oracle Fusion HCM</li><li>CatBoost</li><li>LangChain</li><li>Docker</li><li>GitHub Actions</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- HACKATHONS -->
+    <section class="hacks" id="hackathons" data-sky="gold">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 class="display"><span>Not selected.</span> <span>Still showing up.</span></h2>
+          <p class="section-note">Six hackathons, six different endings. None of them ended my curiosity.</p>
+        </header>
+        <blockquote class="reflection">
+          <p>It’s hard not to replay the pitch, the demo, and the moment the results came out. I felt that disappointment more than once. Then came the quieter decision: try again, with another idea and a little more experience.</p>
+        </blockquote>
+
+        <ol class="trail" id="trail">
+          <li class="stop">
+            <time datetime="2025-03">Mar 2025</time>
+            <details class="hack">
+              <summary>
+                <span class="event">Smart Gujarat Hackathon</span>
+                <span class="hack-title">NutriTrack AI</span>
+                <span class="hack-desc">A nutrition tracker that estimates calories from food photos, logs meals, and tracks daily intake against a personal limit.</span>
+                <span class="toggle">Details</span>
+              </summary>
+              <div class="hack-body">
+                <p>We presented a working prototype for keeping everyday food choices visible and easier to track.</p>
+                <ul>
+                  <li>Recognizes a dish from an uploaded photo and estimates its calories.</li>
+                  <li>Logs food intake and compares it with a daily limit the user sets.</li>
+                  <li>Includes a predefined nutrition list for quick calorie lookups.</li>
+                </ul>
+                <p class="outcome"><strong>Outcome</strong> Presented a working prototype. Not selected for the next evaluation round.</p>
+              </div>
+            </details>
+          </li>
+          <li class="stop">
+            <time datetime="2025-07">Jul 2025</time>
+            <details class="hack">
+              <summary>
+                <span class="event">Odoo Hackathon ’25</span>
+                <span class="hack-title">SkillSplit</span>
+                <span class="hack-desc">A peer-to-peer platform where people trade skills: teach what you know, learn what you want, no money involved.</span>
+                <span class="toggle">Details</span>
+              </summary>
+              <div class="hack-body">
+                <p>Learning becomes reciprocal. Instead of paying for a course, members share what they know and learn from each other.</p>
+                <ul>
+                  <li>Profiles list skills a member can teach, proficiency levels, and skills they want to learn.</li>
+                  <li>Matches people through two-way swaps or a time-credit system: an hour of teaching earns an hour of learning.</li>
+                  <li>Covers session scheduling, peer reviews and ratings, skill badges, and completion streaks.</li>
+                </ul>
+                <p class="outcome"><strong>Outcome</strong> Did not advance to the offline round.</p>
+              </div>
+            </details>
+          </li>
+          <li class="stop">
+            <time datetime="2025-08-30">30 Aug 2025</time>
+            <details class="hack">
+              <summary>
+                <span class="event">HackOut ’25, DA-IICT</span>
+                <span class="hack-title">Mangrove Guardian</span>
+                <span class="hack-desc">A community platform that pairs local incident reports with AI checks and satellite change detection to protect coastal mangroves.</span>
+                <span class="toggle">Details</span>
+              </summary>
+              <div class="hack-body">
+                <p>Mangroves shield coasts from cyclones and store far more carbon than tropical forests, yet illegal cutting and land reclamation keep eating them. Reporting is slow and unvalidated. We proposed a way to connect what locals see with what satellites confirm.</p>
+                <ul>
+                  <li>Community members submit geotagged reports with photos, timestamps, and observations.</li>
+                  <li>AI-assisted validation reviews reports and reduces false alarms before anyone is alerted.</li>
+                  <li>Google Earth Engine and Sentinel Hub supply the proposed change-detection layer: past imagery against present.</li>
+                  <li>Verified threats are ranked by severity and sent to NGOs and forestry departments, with a map dashboard for follow-up.</li>
+                  <li>Points, leaderboards and titles like “Mangrove Guardian” reward verified reports.</li>
+                </ul>
+                <p class="stack-line"><strong>Proposed stack</strong> Next.js, React, TypeScript, Tailwind CSS, Express, MongoDB, TensorFlow/PyTorch, Google Earth Engine, Sentinel Hub.</p>
+                <p class="outcome"><strong>Outcome</strong> Not selected for the next round. Satellite and AI features are proposed parts of the solution.</p>
+              </div>
+            </details>
+          </li>
+          <li class="stop">
+            <time datetime="2025-09">Sep 2025</time>
+            <details class="hack">
+              <summary>
+                <span class="event">Smart India Hackathon 2025</span>
+                <span class="hack-title">SafeTour</span>
+                <span class="hack-desc">A tourist safety concept that links trip risk awareness, wearable SOS alerts, and an incident-response dashboard.</span>
+                <span class="toggle">Details</span>
+              </summary>
+              <div class="hack-body">
+                <p>Team Teen Titans Go proposed a Smart Tourist Safety Monitoring and Incident Response System for the Travel and Tourism theme (problem statement SIH25002).</p>
+                <ul>
+                  <li>A QR-based digital tourist ID, with a blockchain-backed trip record and DigiLocker sign-in.</li>
+                  <li>AI-powered day-wise itineraries with location-aware safety scores.</li>
+                  <li>Wearable distress detection and a one-touch SOS that alerts contacts, police and hospitals.</li>
+                  <li>Bluetooth mesh and satellite fallback for areas without cellular coverage.</li>
+                  <li>An authority dashboard with live tracking, risk heatmaps and a prioritized alert queue.</li>
+                </ul>
+                <p class="outcome"><strong>Outcome</strong> Selected for the college round, not for the national round. This was a proposal; I don’t claim an implementation.</p>
+              </div>
+            </details>
+          </li>
+          <li class="stop">
+            <time datetime="2026-01">Jan 2026</time>
+            <details class="hack">
+              <summary>
+                <span class="event">Ingenious Hackathon 7.0, Ahmedabad</span>
+                <span class="hack-title">CareerSynapse</span>
+                <span class="hack-desc">An AI career guidance platform that maps skills, finds gaps, and builds a personalized learning roadmap.</span>
+                <span class="chips"><b>React</b><b>Tailwind CSS</b><b>Node.js</b><b>MongoDB</b><b>OpenAI API</b><b>LangChain</b><b>SerpAPI</b></span>
+                <span class="toggle">Details</span>
+              </summary>
+              <div class="hack-body">
+                <p>I led Team TLE Eliminator, a group of five. CareerSynapse helps learners connect their current skills to the roles they want, then shows a path for closing the gap.</p>
+                <ul>
+                  <li>Maps academic and professional skills against role requirements and scores job readiness.</li>
+                  <li>Generates node-based roadmaps that update as modules are completed.</li>
+                  <li>Pulls curated courses from YouTube, Coursera, Udemy and others through SerpAPI.</li>
+                  <li>Includes a contextual career assistant and an analytics dashboard with downloadable readiness reports.</li>
+                </ul>
+                <p class="outcome"><strong>Outcome</strong> We built everything on the brief and were still not selected.</p>
+              </div>
+            </details>
+          </li>
+          <li class="stop">
+            <time datetime="2026-06">Jun 2026</time>
+            <details class="hack">
+              <summary>
+                <span class="event">Flipkart Hackathon, Bengaluru</span>
+                <span class="hack-title">Traffic Demand Prediction</span>
+                <span class="hack-desc">A machine-learning challenge: estimate traffic demand from location, time, road infrastructure and weather.</span>
+                <span class="chips"><b>Python</b><b>CatBoost</b><b>Pandas</b><b>NumPy</b><b>PyGeoHash</b><b>scikit-learn</b></span>
+                <span class="toggle">Details</span>
+              </summary>
+              <div class="hack-body">
+                <p>I trained this model while on my Accenture internship in Bengaluru. Flipkart’s headquarters were across from my PG, and I could see them from the terrace while I worked on the challenge.</p>
+                <ul>
+                  <li>Scored on R², trained on 77,299 records (88% train, 12% validation) and predicted on 41,778 test rows.</li>
+                  <li>Decoded geohashes into latitude and longitude, and encoded hour and day as sine and cosine so time wraps correctly.</li>
+                  <li>Filled gaps with medians for numbers and “Unknown” for categories.</li>
+                  <li>Trained a CatBoost regressor (2,000 iterations, depth 6, learning rate 0.05, early stopping at 75) that handles the categorical columns natively.</li>
+                </ul>
+                <p class="outcome"><strong>Outcome</strong> Not selected for the hackathon.</p>
+              </div>
+            </details>
+          </li>
+        </ol>
+
+        <div class="carry">
+          <h3>Things I carry forward</h3>
+          <div class="carry-grid">
+            <p><strong>Try again.</strong> Each submission teaches me something about the idea, the pitch, and how I work with a team.</p>
+            <p><strong>Stay grateful.</strong> Every opportunity brings people and perspectives I wouldn’t have met otherwise.</p>
+            <p><strong>Keep making.</strong> A result can close one door while the next project is already taking shape.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects" id="projects" data-sky="dusk">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 class="display">Ideas, made tangible.</h2>
+          <p class="section-note">Each project started with something I wanted to understand or improve. Drag the pillar, or use the arrow keys, to browse.</p>
+        </header>
+      </div>
+
+      <div class="stage" id="stage" role="group" aria-roledescription="carousel" aria-label="Projects" tabindex="0">
+        <div class="ring" id="ring">
+          <button class="tile" type="button" data-index="0" aria-label="Finora AI, September to October 2026">
+            <svg viewBox="0 0 280 190" aria-hidden="true"><rect width="280" height="190" fill="#0d3b4a"/><g fill="#7ee0c3"><rect x="34" y="112" width="18" height="46" rx="2" opacity=".5"/><rect x="62" y="96" width="18" height="62" rx="2" opacity=".6"/><rect x="90" y="120" width="18" height="38" rx="2" opacity=".5"/><rect x="118" y="78" width="18" height="80" rx="2" opacity=".75"/><rect x="146" y="64" width="18" height="94" rx="2"/><rect x="174" y="88" width="18" height="70" rx="2" opacity=".7"/></g><path d="M34 62C80 70 110 40 160 38s70 14 86 4" fill="none" stroke="#ffd166" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 8"/><text x="214" y="150" font-family="Bricolage Grotesque, sans-serif" font-size="64" font-weight="700" fill="#ffd166" text-anchor="middle">₹</text></svg>
+            <span class="tile-meta">Sep–Oct 2026</span>
+            <span class="tile-title">Finora AI</span>
+            <span class="tile-tag">Making sense of everyday spending.</span>
+          </button>
+          <button class="tile" type="button" data-index="1" aria-label="TrackIt, August 2026">
+            <svg viewBox="0 0 280 190" aria-hidden="true"><rect width="280" height="190" fill="#4a1d3d"/><g font-family="Bricolage Grotesque, sans-serif" font-size="11" fill="#fff"><rect x="28" y="28" width="224" height="38" rx="5" fill="#ffffff22"/><circle cx="46" cy="47" r="6" fill="#ff7a8a"/><text x="62" y="51">Payment flow error</text><text x="196" y="51" fill="#ff9aa6">High</text><rect x="28" y="76" width="224" height="38" rx="5" fill="#ffffff22"/><circle cx="46" cy="95" r="6" fill="#8ab4ff"/><text x="62" y="99">Update onboarding copy</text><text x="196" y="99" fill="#a9c6ff">In progress</text><rect x="28" y="124" width="224" height="38" rx="5" fill="#ffffff22"/><circle cx="46" cy="143" r="6" fill="#7ee0a0"/><text x="62" y="147">Fix report export</text><text x="196" y="147" fill="#9cf0b8">Resolved</text></g></svg>
+            <span class="tile-meta">Aug 2026</span>
+            <span class="tile-title">TrackIt</span>
+            <span class="tile-tag">A clearer path from bug to fix.</span>
+          </button>
+          <button class="tile" type="button" data-index="2" aria-label="Collaborative Whiteboard, October 2025">
+            <svg viewBox="0 0 280 190" aria-hidden="true"><rect width="280" height="190" fill="#17335f"/><circle cx="92" cy="86" r="34" fill="none" stroke="#8fd3ff" stroke-width="4"/><rect x="150" y="52" width="70" height="52" rx="4" fill="none" stroke="#ffd166" stroke-width="4" transform="rotate(8 185 78)"/><path d="M40 150c30-30 60 20 90-6s50-24 110-8" fill="none" stroke="#ffffffcc" stroke-width="4" stroke-linecap="round"/><g font-family="Bricolage Grotesque, sans-serif" font-size="10" font-weight="600"><path d="M120 60l0 22 6-5 4 10 4-2-4-10 8 0z" fill="#ff7a8a"/><rect x="134" y="48" width="44" height="16" rx="8" fill="#ff7a8a"/><text x="156" y="59" fill="#17335f" text-anchor="middle">maurya</text><path d="M214 118l0 22 6-5 4 10 4-2-4-10 8 0z" fill="#7ee0c3"/><rect x="228" y="106" width="42" height="16" rx="8" fill="#7ee0c3"/><text x="249" y="117" fill="#17335f" text-anchor="middle">team</text></g></svg>
+            <span class="tile-meta">Oct 2025</span>
+            <span class="tile-title">Collaborative Whiteboard</span>
+            <span class="tile-tag">One canvas. Many cursors.</span>
+          </button>
+          <button class="tile" type="button" data-index="3" aria-label="Smart Warehouse, December 2025">
+            <svg viewBox="0 0 280 190" aria-hidden="true"><rect width="280" height="190" fill="#4a3210"/><g fill="#ffcf6b"><rect x="26" y="40" width="30" height="24" rx="2"/><rect x="62" y="40" width="30" height="24" rx="2" opacity=".7"/><rect x="98" y="40" width="30" height="24" rx="2"/><rect x="26" y="78" width="30" height="24" rx="2" opacity=".7"/><rect x="62" y="78" width="30" height="24" rx="2"/><rect x="98" y="78" width="30" height="24" rx="2" opacity=".5"/></g><path d="M20 70H136M20 108H136" stroke="#ffffff55" stroke-width="2"/><g fill="#fff3d0"><rect x="160" y="110" width="14" height="40" rx="2" opacity=".5"/><rect x="180" y="96" width="14" height="54" rx="2" opacity=".6"/><rect x="200" y="82" width="14" height="68" rx="2" opacity=".8"/><rect x="220" y="62" width="14" height="88" rx="2"/><rect x="240" y="48" width="14" height="102" rx="2"/></g><path d="M158 60l92-20" stroke="#ff9a5c" stroke-width="3" stroke-linecap="round"/></svg>
+            <span class="tile-meta">Dec 2025</span>
+            <span class="tile-title">Smart Warehouse</span>
+            <span class="tile-tag">Less guesswork on the shelf.</span>
+          </button>
+          <button class="tile" type="button" data-index="4" aria-label="Code Arena, March to April 2026">
+            <svg viewBox="0 0 280 190" aria-hidden="true"><rect width="280" height="190" fill="#2a1d5e"/><g font-family="Bricolage Grotesque, sans-serif" font-size="13" fill="#d9ccff"><rect x="26" y="30" width="108" height="130" rx="6" fill="#ffffff14"/><rect x="146" y="30" width="108" height="130" rx="6" fill="#ffffff14"/><path d="M40 56h56M40 74h80M40 92h44M40 110h70M40 128h52" stroke="#b9a6ff" stroke-width="5" stroke-linecap="round"/><path d="M160 56h56M160 74h80M160 92h44M160 110h70M160 128h40" stroke="#b9a6ff" stroke-width="5" stroke-linecap="round"/></g><path d="M122 74L158 74M122 92L158 92" stroke="#ffd166" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 6"/><circle cx="140" cy="168" r="9" fill="#ffd166"/><path d="M135 168l4 4 7-8" fill="none" stroke="#2a1d5e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="tile-meta">Mar–Apr 2026</span>
+            <span class="tile-title">Code Arena</span>
+            <span class="tile-tag">A coding platform that checks for copying.</span>
+          </button>
+        </div>
+        <div class="pillar-glow" aria-hidden="true"></div>
+      </div>
+
+      <div class="wrap controls-row">
+        <button class="round" id="prev" type="button" aria-label="Previous project">‹</button>
+        <p class="counter" aria-live="polite"><span id="counter-now">1</span> of 5</p>
+        <button class="round" id="next" type="button" aria-label="Next project">›</button>
+      </div>
+
+      <div class="wrap dossiers" id="dossiers">
+        <article class="dossier" id="p-0">
+          <div class="dossier-head">
+            <p class="dossier-meta">Sep–Oct 2026 · In progress</p>
+            <h3>Finora AI</h3>
+            <p class="dossier-sum">An AI-powered personal finance platform. Android only collects. The backend does the thinking. The web app is the product. It turns bank SMS, payment notifications and statements into one clean ledger of UPI transactions.</p>
+            <ul class="chips"><li>Python</li><li>FastAPI</li><li>Next.js</li><li>Kotlin</li><li>Flutter</li><li>PostgreSQL</li><li>SQLite</li><li>Gemini / Groq</li></ul>
+          </div>
+          <div class="dossier-body">
+            <ul class="points">
+              <li><strong>Regex first, AI second.</strong> A message goes to Gemini or Groq only when parsing confidence drops below 0.75.</li>
+              <li><strong>No hallucinated numbers.</strong> AI output is accepted only if the amount, merchant and reference literally appear in the original message.</li>
+              <li><strong>One transaction, one record.</strong> The same payment seen from two sources becomes a single canonical transaction with its source history kept. Same-source look-alikes are never auto-merged.</li>
+              <li><strong>Reliable Android collector.</strong> Notification and SMS listeners, local filtering, an offline Room queue, and WorkManager retries.</li>
+              <li><strong>Import with a preview.</strong> CSV, Excel and PDF imports show what will change before anything is committed. Scanned PDFs are refused with a clear message.</li>
+              <li><strong>Finance tools.</strong> Analytics, platform breakdowns, budgets, savings goals, a duplicate-review screen, and an AI assistant that answers from live data.</li>
+              <li><strong>Privacy by design.</strong> Raw SMS text is never logged, and ingestion is idempotent through SHA-256 event hashes.</li>
+              <li><strong>52 automated backend tests</strong> cover core transaction processing.</li>
+            </ul>
+            <p class="flow"><strong>Pipeline</strong> Transaction source → parse → confidence check → validate → normalize → reconcile → insights</p>
+            <p class="status"><strong>Where it stands</strong> Phases 0 to 6 are built and tested. Next: anomaly detection, cash-flow forecasts, saving budgets and goals to a database (they are held in memory today), authentication, and deployment.</p>
+          </div>
+        </article>
+
+        <article class="dossier" id="p-1" hidden>
+          <div class="dossier-head">
+            <p class="dossier-meta">Aug 2026 · Prototype</p>
+            <h3>TrackIt</h3>
+            <p class="dossier-sum">An internal defect tracker, like a small Jira. Reporters log defects, admins assign them, developers fix them, and admins close them. The workflow rules live in the database, not just the controllers.</p>
+            <ul class="chips"><li>ASP.NET Core MVC</li><li>.NET 8</li><li>C#</li><li>SQL Server</li><li>T-SQL</li><li>Dapper</li><li>EF Core</li></ul>
+          </div>
+          <div class="dossier-body">
+            <ul class="points">
+              <li><strong>Three roles.</strong> Reporters log tickets and comment. Developers move assigned tickets through In Progress to Resolved. Admins assign, close, reopen, and manage users and projects.</li>
+              <li><strong>Rules in T-SQL.</strong> Stored procedures and functions handle status transitions, assignments, SLA deadlines and breach checks. A trigger writes the audit trail on every status or assignee change.</li>
+              <li><strong>Search that scales.</strong> Filter by status, priority, assignee, project and text, with server-side paging.</li>
+              <li><strong>Dashboards and reports.</strong> Open versus closed, SLA breaches, ticket aging, resolution time per developer, and a weekly PDF summary.</li>
+              <li><strong>Notifications.</strong> Email on assignment and closure, and a Slack or Teams webhook when a Critical ticket appears.</li>
+              <li><strong>Two data-access styles on purpose.</strong> Dapper for workflows and reports, EF Core for plain CRUD and Identity.</li>
+            </ul>
+            <p class="flow"><strong>Architecture</strong> MVC → Core services → Infrastructure → SQL Server. Transition rules exist in both C# and T-SQL, and the database has the final word.</p>
+            <p class="status"><strong>Where it stands</strong> The full source is written, with xUnit tests against hand-written fakes. This version has not yet been compiled and run end to end.</p>
+          </div>
+        </article>
+
+        <article class="dossier" id="p-2" hidden>
+          <div class="dossier-head">
+            <p class="dossier-meta">Oct 2025</p>
+            <h3>Collaborative Whiteboard</h3>
+            <p class="dossier-sum">A real-time shared canvas where drawings, cursors and room chat stay in sync across collaborators, built to scale beyond a single server.</p>
+            <ul class="chips"><li>React 19</li><li>Konva</li><li>Zustand</li><li>Node.js</li><li>Express 5</li><li>Socket.io</li><li>MongoDB</li><li>Redis</li><li>Zod</li><li>Docker</li></ul>
+          </div>
+          <div class="dossier-body">
+            <ul class="points">
+              <li><strong>Draw together.</strong> Freehand lines, rectangles, circles and text, with live named cursors and an in-room chat.</li>
+              <li><strong>Undo and redo</strong> with full client-side history and keyboard shortcuts.</li>
+              <li><strong>Nothing gets lost.</strong> Boards auto-save to MongoDB every 30 seconds and reload when you rejoin. Server-side snapshots can be restored.</li>
+              <li><strong>Scales sideways.</strong> The Socket.io Redis adapter and Redis-backed presence let several Node processes serve one room.</li>
+              <li><strong>Defensive by default.</strong> Every socket payload is validated with Zod before it touches state, and logging is structured and levelled.</li>
+              <li><strong>Ships with</strong> Docker Compose and a GitHub Actions workflow.</li>
+            </ul>
+            <p class="flow"><strong>Architecture</strong> React/Konva client → Socket.io handlers (rooms, shapes, cursors, chat, history) → MongoDB for board history, Redis for presence and cross-instance pub/sub.</p>
+            <p class="status"><strong>Note</strong> The CI workflow is configured. I haven’t confirmed a successful run.</p>
+          </div>
+        </article>
+
+        <article class="dossier" id="p-3" hidden>
+          <div class="dossier-head">
+            <p class="dossier-meta">Dec 2025 · Team project</p>
+            <h3>Smart Warehouse</h3>
+            <p class="dossier-sum">An inventory platform that goes beyond CRUD: it forecasts demand, suggests how much to order, and raises purchase orders on its own when stock runs low.</p>
+            <ul class="chips"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>Prisma</li><li>Recharts</li></ul>
+          </div>
+          <div class="dossier-body">
+            <ul class="points">
+              <li><strong>Order smarter.</strong> Economic Order Quantity suggests order sizes, and reordering runs automatically when stock hits the reorder point.</li>
+              <li><strong>Forecast demand.</strong> A seven-day moving average, with forecast accuracy tracked using MAE and MAPE.</li>
+              <li><strong>Track every batch.</strong> FIFO deduction, expiry dates, warehouse locations, suppliers, and a purchase-order flow from draft to received.</li>
+              <li><strong>Read the stock.</strong> ABC analysis, stock turnover, inventory valuation and sales charts.</li>
+              <li><strong>Runs by itself.</strong> Scheduled jobs handle the morning reorder check, nightly forecasting and expiry alerts.</li>
+              <li><strong>Role-based access</strong> for Admin and Staff, with JWT sessions and bcrypt-hashed passwords.</li>
+            </ul>
+            <p class="status"><strong>My contribution</strong> Mostly the frontend, plus collaboration on parts of the EOQ and reordering logic and on role-based access. No cost-savings claims are made, because none were measured.</p>
+          </div>
+        </article>
+
+        <article class="dossier" id="p-4" hidden>
+          <div class="dossier-head">
+            <p class="dossier-meta">Mar–Apr 2026</p>
+            <h3>Code Arena</h3>
+            <p class="dossier-sum">A coding platform with plagiarism detection, built on a complete authentication system with email OTP password recovery.</p>
+            <ul class="chips"><li>React 18</li><li>TypeScript</li><li>Tailwind CSS</li><li>shadcn/ui</li><li>Express.js</li><li>MongoDB</li><li>JWT</li><li>Nodemailer</li></ul>
+          </div>
+          <div class="dossier-body">
+            <ul class="points">
+              <li><strong>Plagiarism detection</strong> built into the platform to keep submissions honest.</li>
+              <li><strong>Sign up and sign in</strong> with email and password, using JWT sessions and bcrypt hashing.</li>
+              <li><strong>Forgot-password flow</strong> with an emailed one-time code, verification, and reset.</li>
+              <li><strong>Clean MVC backend.</strong> Models, controllers, routes, auth middleware and standardized API responses.</li>
+              <li><strong>Responsive dark UI</strong> built with shadcn/ui and Lucide icons.</li>
+            </ul>
+            <p class="status"><strong>Protected API</strong> Signup, login, profile, send-OTP, verify-OTP and reset-password endpoints, with JWT verification on protected routes.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="exp" id="internship" data-sky="night">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 class="display"><span>New city.</span> <span>New people.</span> <span>New perspective.</span></h2>
+          <p class="section-note">My first time in Bengaluru changed how I think about work. These roles taught me to learn from others and build around real users.</p>
+        </header>
+
+        <article class="role">
+          <div class="role-side">
+            <p class="role-dates">18 May – 10 Jul 2026</p>
+            <p class="role-place">Bengaluru</p>
+          </div>
+          <div class="role-main">
+            <h3>Associate Software Engineer Intern</h3>
+            <p class="role-company">Accenture, Oracle Fusion Cloud HCM</p>
+            <p>An eight-week industrial training internship on Oracle Fusion Cloud HCM, focused on Core HR and Workforce Administration. I configured and debugged Fast Formulas, worked with workforce data through HCM Data Loader (HDL), and ran 7+ employee lifecycle transactions.</p>
+
+            <ol class="weeks" aria-label="How the eight weeks progressed">
+              <li><b>Weeks 1–2</b><span>Cybersecurity and AI: secure SDLC, IAM, an OWASP Top 10 lab, then Generative AI and Agentic AI.</span></li>
+              <li><b>Weeks 3–4</b><span>Data and Oracle Cloud: SQL, PL/SQL, XML, Oracle Integration Cloud, Visual Builder.</span></li>
+              <li><b>Weeks 5–6</b><span>Core HR, lifecycle and HDL: workforce structures, transactions, bulk data migration.</span></li>
+              <li><b>Weeks 7–8</b><span>Talent, absence, Fast Formula, security and benefits.</span></li>
+            </ol>
+
+            <ul class="points">
+              <li>Configured Grades, Jobs and Positions and traced how they link to Legal Entities, Business Units and Departments.</li>
+              <li>Executed 7+ end-to-end transactions: hiring, promotions, assignment changes, local and global transfers, rehires and terminations.</li>
+              <li>Wrote and debugged custom Fast Formulas using database items, user-defined tables, conditionals and ESS_LOG_WRITE logging.</li>
+              <li>Configured performance goals, review periods and goal plans. Explored absence accruals, Security Console roles and benefits administration.</li>
+            </ul>
+
+            <p class="subhead">Completed programs</p>
+            <ul class="chips"><li>Cybersecurity Learning Path (Percipio)</li><li>OWASP Top 10 Mitigations Lab (Percipio)</li><li>Generative AI Fluency (Udacity)</li><li>Agentic AI Fluency (Udacity)</li></ul>
+
+            <p class="role-note">Beyond the technical work, the internship gave me a glimpse of professional life: collaborating with different teams, learning from experienced colleagues, asking better questions, and taking ownership. Living in a new city made it meaningful in both ways.</p>
+          </div>
+        </article>
+
+        <article class="role">
+          <div class="role-side">
+            <p class="role-dates">Feb – Mar 2026</p>
+            <p class="role-place">Modasa, Gujarat</p>
+          </div>
+          <div class="role-main">
+            <h3>Freelance Web Developer</h3>
+            <p class="role-company">Decent Homeopathy Clinic</p>
+            <p>The official website for Dr. Manish Darji’s classical homeopathic clinic, built for real patients. The goal was a site that makes the clinic’s services easy to find and use, even on a small Android phone.</p>
+            <ul class="points">
+              <li>Available in English, Hindi and Gujarati.</li>
+              <li>Online appointment booking with report uploads, emailed straight to the clinic.</li>
+              <li>An AI symptom checker that falls back to a rule-based engine, live Google reviews, and a patient gallery with before-and-after cases.</li>
+              <li>A password-protected admin panel to manage cases, conditions, gallery, reviews, videos and homepage content.</li>
+              <li>Responsive down to 360px, containerized with Docker, and tested through a GitHub Actions pipeline (lint, tests, build, Docker).</li>
+            </ul>
+            <ul class="chips"><li>Next.js</li><li>React</li><li>Framer Motion</li><li>MongoDB Atlas</li><li>Nodemailer</li><li>Leaflet</li><li>Vitest</li><li>Playwright</li><li>Docker</li></ul>
+            <p class="role-note">Working with a real clinic taught me to turn a client’s requirements into features, and to build around the people who will use them.</p>
+            <a class="ext" href="https://drmanishdarjihomeopathy.in/" target="_blank" rel="noreferrer">Visit the live clinic website ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact" data-sky="night">
+      <div class="wrap">
+        <h2 class="display big">Have an idea? Let’s talk.</h2>
+        <p class="contact-copy">If something here caught your eye, or you’d like to build something together, I’d be glad to hear from you.</p>
+        <div class="mail-row">
+          <a class="mail" href="mailto:mauryadarji2006@gmail.com">mauryadarji2006@gmail.com</a>
+          <button class="btn btn-solid" id="copy-mail" type="button">Copy email</button>
+        </div>
+        <ul class="links">
+          <li><a href="https://www.linkedin.com/in/maurya-darji-b9ab80288/" target="_blank" rel="noreferrer">LinkedIn ↗</a></li>
+          <li><a href="https://github.com/mauryadarji04" target="_blank" rel="noreferrer">GitHub ↗</a></li>
+          <li><a href="tel:+919054492677">+91 90544 92677</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>© 2026 Maurya Darji. Built by hand, with a little persistence.</p>
+    <a href="#top">Back to sunrise ↑</a>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
