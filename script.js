@@ -419,3 +419,168 @@
 
   updateSky();
 })();
+
+/* ============================================================
+   UI ENHANCEMENTS — appended
+   ============================================================ */
+(() => {
+  'use strict';
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const clampV = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+
+  /* ---------- Scroll progress bar ---------- */
+  const bar = document.createElement('div');
+  bar.className = 'scroll-bar';
+  document.body.prepend(bar);
+  const updateBar = () => {
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.width = (max > 0 ? clampV(window.scrollY / max) * 100 : 0) + '%';
+  };
+  window.addEventListener('scroll', updateBar, { passive: true });
+  updateBar();
+
+  /* ---------- Custom cursor ---------- */
+  const isFine = window.matchMedia('(pointer: fine)').matches;
+  if (isFine && !reduceMotion) {
+    const dot = document.createElement('div');
+    const ring = document.createElement('div');
+    dot.className = 'cur-dot';
+    ring.className = 'cur-ring';
+    document.body.append(dot, ring);
+
+    let cx = -200, cy = -200, rx = -200, ry = -200;
+    let rafCur = 0;
+
+    window.addEventListener('pointermove', (e) => {
+      cx = e.clientX; cy = e.clientY;
+      dot.style.left = cx + 'px';
+      dot.style.top  = cy + 'px';
+      if (!rafCur) rafCur = requestAnimationFrame(movRing);
+    });
+
+    const movRing = () => {
+      rafCur = 0;
+      rx += (cx - rx) * 0.14;
+      ry += (cy - ry) * 0.14;
+      ring.style.left = rx + 'px';
+      ring.style.top  = ry + 'px';
+      if (Math.abs(cx - rx) > 0.4 || Math.abs(cy - ry) > 0.4) rafCur = requestAnimationFrame(movRing);
+    };
+
+    const interactSel = 'a, button, [role="button"], summary, .tile, .round, .mark, .ext, .mail, label, input, textarea';
+    document.addEventListener('pointerover', (e) => {
+      const on = e.target.closest(interactSel);
+      dot.classList.toggle('on-interactive', !!on);
+      ring.classList.toggle('on-interactive', !!on);
+    });
+    document.addEventListener('pointerdown', () => {
+      dot.classList.add('clicking');
+      ring.classList.add('clicking');
+    });
+    document.addEventListener('pointerup', () => {
+      dot.classList.remove('clicking');
+      ring.classList.remove('clicking');
+    });
+    document.addEventListener('pointerleave', () => {
+      dot.style.opacity = '0';
+      ring.style.opacity = '0';
+    });
+    document.addEventListener('pointerenter', () => {
+      dot.style.opacity = '';
+      ring.style.opacity = '';
+    });
+  }
+
+  /* ---------- Section reveal (IntersectionObserver) ---------- */
+  if ('IntersectionObserver' in window && !reduceMotion) {
+    // Mark elements we want to reveal
+    const revealTargets = [
+      '.about-grid',
+      '.facts',
+      '.tools',
+      '.reflection',
+      '.carry',
+      '.section-head',
+      '.role',
+      '.contact .display',
+      '.contact-copy',
+      '.mail-row',
+      '.links',
+    ];
+    revealTargets.forEach((sel) => {
+      document.querySelectorAll(sel).forEach((el) => {
+        if (!el.closest('.hero')) el.classList.add('reveal');
+      });
+    });
+
+    // Stagger the facts row children
+    const factsEl = document.querySelector('.facts');
+    if (factsEl) { factsEl.classList.remove('reveal'); factsEl.classList.add('reveal-stagger'); }
+
+    // Stagger carry-grid children
+    const carryGrid = document.querySelector('.carry-grid');
+    if (carryGrid) { carryGrid.classList.remove('reveal'); carryGrid.classList.add('reveal-stagger'); }
+
+    const ro = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (en.isIntersecting) {
+          en.target.classList.add('in');
+          ro.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal, .reveal-stagger').forEach((el) => ro.observe(el));
+  }
+
+  /* ---------- Stat spring pop after count-up finishes ---------- */
+  if (!reduceMotion) {
+    const counters = document.querySelectorAll('[data-count]');
+    counters.forEach((el) => {
+      // Watch for textContent change settling — use a MutationObserver
+      let popTimer = 0;
+      const mo = new MutationObserver(() => {
+        clearTimeout(popTimer);
+        popTimer = setTimeout(() => {
+          el.classList.remove('stat-pop');
+          void el.offsetWidth; // reflow to restart
+          el.classList.add('stat-pop');
+          mo.disconnect();
+        }, 80);
+      });
+      mo.observe(el, { childList: true, characterData: true, subtree: true });
+    });
+  }
+
+  /* ---------- Hack card 3-D tilt ---------- */
+  if (!reduceMotion) {
+    document.querySelectorAll('.hack').forEach((card) => {
+      card.addEventListener('pointermove', (e) => {
+        const r = card.getBoundingClientRect();
+        const nx = ((e.clientX - r.left) / r.width  - 0.5) * 2;
+        const ny = ((e.clientY - r.top)  / r.height - 0.5) * 2;
+        card.style.transform = `perspective(700px) rotateY(${nx * 5}deg) rotateX(${-ny * 4}deg) translateZ(4px)`;
+      });
+      card.addEventListener('pointerleave', () => {
+        card.style.transform = '';
+      });
+    });
+  }
+
+  /* ---------- Magnetic contact buttons ---------- */
+  if (!reduceMotion) {
+    document.querySelectorAll('.mail-row .btn, .links a').forEach((el) => {
+      el.classList.add('mag-btn');
+      el.addEventListener('pointermove', (e) => {
+        const r = el.getBoundingClientRect();
+        const dx = (e.clientX - (r.left + r.width  / 2)) * 0.28;
+        const dy = (e.clientY - (r.top  + r.height / 2)) * 0.28;
+        el.style.transform = `translate(${dx}px, ${dy}px)`;
+      });
+      el.addEventListener('pointerleave', () => {
+        el.style.transform = '';
+      });
+    });
+  }
+
+})();
